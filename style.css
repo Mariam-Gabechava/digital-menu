@@ -1,3 +1,5 @@
+/* General */
+
 body {
      font-family: Arial, sans-serif;
      background-color: #fdf8f2;
@@ -13,36 +15,40 @@ body {
      border-bottom: 2px solid #8b4513;
      padding-bottom: 20px;
      margin-bottom: 30px;
- }
+    }
+    
+    h1 {
+        color: #8b4513;
+        margin-bottom: 5px;
+    }
+    
+    h2 {
+        color: #5c3317;
+        border-bottom: 1px solid #d2b48c;
+        padding-bottom: 5px;
+    }
+/* Banner      */
+.promo-banner {
+        background-color: #d9534f;
+        color: #ffffff;
+        text-align: center;
+        padding: 12px;
+        font-weight: bold;
+        border-radius: 6px;
+        margin-bottom: 20px;
+    }
 
-h1 {
-    color: #8b4513;
-    margin-bottom: 5px;
- }
+/* Dishes and Drinks     */
+section {
+    margin-bottom: 30px;
+}
 
- h2 {
-     color: #5c3317;
-     border-bottom: 1px solid #d2b48c;
-     padding-bottom: 5px;
- }
+ul li {
+    margin-bottom: 8px;
+    font-size: 16px; 
+}
 
- section {
-     margin-bottom: 30px;
- }
-
- ui li {
-     margin-bottom: 8px;
-     front-size: 16px;
- }
-
- footer {
-     text-align: center;
-     border-top: 2px solid #8b4513;
-     padding-top: 15px;
-     margin-top: 40px;
-     color: #555555;
- }
-
+/* Desserts */
 #desserts {
     background-color: #fff3e6;
     border: 2px dashed #d2691e;
@@ -50,12 +56,11 @@ h1 {
     padding: 15px 20px;
 }
 
-.promo-banner {
-    background-color: #d9534f;
-    color: #ffffff;
+/* Footer */
+footer {
     text-align: center;
-    padding: 12px;
-    font-weight: bold;
-    border-radius: 6px;
-    margin-bottom: 20px;
+    border-top: 2px solid #8b4513;
+    padding-top: 15px;
+    margin-top: 40px;
+    color: #555555;
 }
