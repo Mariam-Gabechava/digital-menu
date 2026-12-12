@@ -25,3 +25,20 @@ h1 {
      border-bottom: 1px solid #d2b48c;
      padding-bottom: 5px;
  }
+
+ section {
+     margin-bottom: 30px;
+ }
+
+ ui li {
+     margin-bottom: 8px;
+     front-size: 16px;
+ }
+
+ footer {
+     text-align: center;
+     border-top: 2px solid #8b4513;
+     padding-top: 15px;
+     margin-top: 40px;
+     color: #555555;
+ }
