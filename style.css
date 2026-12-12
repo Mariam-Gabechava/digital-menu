@@ -40,12 +40,11 @@ body {
 
 /* Dishes and Drinks     */
 section {
-    margin-bottom: 30px;
-}
-
-ul li {
-    margin-bottom: 8px;
-    font-size: 16px; 
+    background-color: #ffffff;
+    border: 1px solid #e6d5c3;
+    border-radius: 10px;
+    padding: 15px 20px;
+    margin-bottom: 25px;
 }
 
 /* Desserts */
@@ -63,4 +62,22 @@ footer {
     padding-top: 15px;
     margin-top: 40px;
     color: #555555;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    body {
+        margin: 15px auto;
+        padding: 0 12px;
+    }
+
+    .promo-banner {
+        font-size: 14px;
+        padding: 10px;
+        line-height: 1.4;
+    }
+
+    section {
+        padding: 12px 15px;
+    }
 }
