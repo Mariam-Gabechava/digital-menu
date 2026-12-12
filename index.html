@@ -3,53 +3,61 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Cafe Adjara - Digital Menu</title>
-    <link rel="stylesheet" href="style.css">
+    <title>Cafe Adjara - Menu</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://w3.org' viewBox='0 0 100 100'><text y='.9em' font-size='90'>☕</text></svg>">
+
 </head>
 <body>
     <div class="promo-banner">
-        Happy Hours: 14:00 - 17:00  | -20% off on all drinks!
+        Happy Hours: 14:00 - 17:00 | -20% off on all drinks!
     </div>
     <header>
         <h1>Cafe Adjara</h1>
         <p>Traditional taste and warm hospitality in every bite</p>
+    <nav class="menu-nav">
+       <a href="#hot-dishes">Hot Dishes</a>
+       <a href="#drinks">Drinks</a>
+       <a href="#desserts">Desserts</a>
+    </nav>
+
+
     </header>
-    <section>
+    <section id="hot-dishes">
         <h2>Hot Dishes</h2>
-        <div>
-            <h3>Adjarian Khachapuri - 18 GEL</h3>
-            <P>Traditional boat-shaped bread filled with melted Sulguni cheese, butter, and egg yolk</P>
+        <div class="menu-item">
+            <h3><span>Adjarian Khachapuri</span> <span class="price">18 GEL</span></h3>
+            <p>Traditional boat-shaped bread filled with melted Sulguni cheese, butter, and egg yolk</p>
         </div>
-        <div>
-            <h3>Khinkali (5 pcs) - 10 GEL</h3>
-            <P>Juicy Georgian dumplings stuffed with spiced beef and pork</P>
+        <div class="menu-item">
+            <h3><span>Khinkali (5 pcs)</span> <span class="price">10 GEL</span></h3>
+            <p>Juicy Georgian dumplings stuffed with spiced beef and pork</p>
         </div>
-        <div>
-            <h3>Ojakhuri - 16 GEL</h3>
-            <P>Roasted pork with golden potatoes, onions, and fresh herbs</P>
+        <div class="menu-item">
+            <h3><span>Ojakhuri</span> <span class="price">16 GEL</span></h3>
+            <p>Roasted pork with golden potatoes, onions, and fresh herbs</p>
         </div>
     </section>
-    <section>
+    <section id="drinks">
         <h2>Drinks</h2>
         <ul>
-            <li>Turkish Coffee - 5 GEL</li>
-            <li>Georgian Lemonade (Tarragon) - 4 GEL</li>
-            <li>Fresh Orange Juice -8 GEL</li>
-            <li>Green Tea - 4 GEL</li>
+            <li><span>Turkish Coffee</span> <span class="price">5 GEL</span></li>
+            <li><span>Georgian Lemonade (Tarragon)</span> <span class="price">4 GEL</span></li>
+            <li><span>Fresh Orange Juice</span> <span class="price">8 GEL</span></li>
+            <li><span>Green Tea</span> <span class="price">4 GEL</span></li>
         </ul>
     </section>
     <section id="desserts">
         <h2>Desserts</h2>
-        <ui>
-            <li>Pelamushi with Walnuts - 7 GEL</li>
-            <li>Churchkhela - 6 GEL</li>
-            <li>Honey Cake (Medovik) - 9 GEL</li>
-        </ui>
+        <ul>
+            <li><span>Pelamushi with Walnuts</span> <span class="price">7 GEL</span></li>
+            <li><span>Churchkhela</span> <span class="price">6 GEL</span></li>
+            <li><span>Honey Cake (Medovik)</span> <span class="price">9 GEL</span></li>
+        </ul>
     </section>
     <footer>
         <p>Working Hours: Mon - Sun, 10:00 - 23:00</p>
-        <p>Address: 15 Rustaveli Ave, Batumi</p>
-        <p>Phone: <a href="tel:+995555123456">+995 555 12 34 56</a> </p>
+        <p>Address: <a href="https://google.com" target="_blank">15 Rustaveli Ave, Batumi</a></p>
+        <p>Phone: <a href="tel:+995555123456">+995 555 12 34 56</a></p>
     </footer>
 </body>
 </html>
